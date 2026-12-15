@@ -1,0 +1,20 @@
+{
+  "name": "pipestat",
+  "package": "pipestat",
+  "version": "1.0.0",
+  "title": "مكتبة pipestat للغة APL",
+  "description": "مكتبة pipestat للغة APL. كلمات عربية للغة APL تلف حزمة pipestat.",
+  "entry": "pipestat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pipestat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pipestat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pipestat"
+}
